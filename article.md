@@ -113,7 +113,7 @@ Three results would count against the concept:
 
 You can check your own team without any of this. Ask three people to sketch the architecture of your system independently, and compare the sketches. Where they disagree, your shared understanding has a gap.
 
-Agents can build and help with the design, but people must hold the design in their heads. A white paper with the architecture will follow in this repository.
+Agents can build and help with the design, but people must hold the design in their heads. The white paper [Human-Centered Software Factory: An Architecture Concept](whitepaper.md) describes the architecture.
 
 ## References
 

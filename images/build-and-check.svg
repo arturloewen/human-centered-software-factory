@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Tests and code are derived separately and then compared</title>
+  <desc id="d">One agent derives tests from the system model, another agent writes the code and cannot change the tests. Checks lead to three possible findings: the code is wrong, the model is outdated, or a case is missing.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#44546a"/></marker></defs>
+  <rect width="960" height="420" fill="#ffffff"/>
+  <g stroke-width="2">
+    <rect x="30" y="160" width="190" height="100" rx="8" fill="#d3e5f8" stroke="#1d4f88" stroke-width="3"/>
+    <g fill="#f3f4f6" stroke="#5b6675"><rect x="300" y="50" width="220" height="90" rx="8"/><rect x="300" y="280" width="220" height="90" rx="8"/></g>
+    <rect x="590" y="160" width="130" height="100" rx="8" fill="#e6f4ea" stroke="#2e7d4f"/>
+    <g fill="#fff7ed" stroke="#b45309"><rect x="780" y="60" width="160" height="64" rx="8"/><rect x="780" y="178" width="160" height="64" rx="8"/><rect x="780" y="296" width="160" height="64" rx="8"/></g>
+  </g>
+  <g fill="none" stroke="#44546a" stroke-width="2" marker-end="url(#a)">
+    <path d="M125 160V95H297"/><path d="M125 262V325H297"/><path d="M520 95H655V157"/><path d="M520 325H655V263"/>
+    <path d="M722 210H777"/><path d="M750 210V92H777"/><path d="M750 210V328H777"/>
+  </g>
+  <path d="M410 142V278" fill="none" stroke="#8a94a3" stroke-width="2" stroke-dasharray="4 5"/>
+  <rect x="322" y="190" width="176" height="42" fill="#ffffff"/>
+  <g text-anchor="middle" fill="#1f2933">
+    <g font-size="18" font-weight="600"><text x="125" y="204">System model</text><text x="410" y="90">Tests</text><text x="410" y="320">Code</text><text x="655" y="204">Checks</text></g>
+    <g font-size="14">
+      <text x="125" y="230">statements, criteria</text><text x="410" y="116">written first, by one agent</text><text x="410" y="346">written by another agent</text><text x="655" y="230">on every change</text>
+      <g fill="#5b6675"><text x="410" y="206">the implementer</text><text x="410" y="225">cannot change the tests</text></g>
+    </g>
+    <g font-size="15" font-weight="600"><text x="860" y="97">Code is wrong</text><text x="860" y="215">Model is outdated</text><text x="860" y="333">Case is missing</text></g>
+  </g>
+</svg>

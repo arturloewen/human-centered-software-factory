@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Architecture overview</title>
+  <desc id="d">People work in connected views of the system model. Work items are cut from the model. Agents write code and tests inside an enforced environment. Checks compare the result with the model and return findings.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#44546a"/></marker>
+  </defs>
+  <rect width="960" height="500" fill="#ffffff"/>
+  <g font-size="14" fill="#5b6675">
+    <text x="40" y="42">People design and decide</text>
+    <text x="40" y="482">Agents build, checks compare</text>
+  </g>
+  <rect x="265" y="285" width="430" height="165" rx="10" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="480" y="440" font-size="14" fill="#92400e" text-anchor="middle">Enforced limits on files, network and credentials</text>
+  <g stroke-width="2">
+    <g fill="#e8f1fb" stroke="#2f6db3">
+      <rect x="40" y="60" width="220" height="100" rx="8"/>
+      <rect x="340" y="60" width="220" height="100" rx="8"/>
+    </g>
+    <rect x="640" y="60" width="280" height="100" rx="8" fill="#d3e5f8" stroke="#1d4f88" stroke-width="3"/>
+    <g fill="#f3f4f6" stroke="#5b6675">
+      <rect x="40" y="310" width="180" height="100" rx="8"/>
+      <rect x="285" y="310" width="170" height="100" rx="8"/>
+      <rect x="505" y="310" width="170" height="100" rx="8"/>
+    </g>
+    <rect x="740" y="310" width="180" height="100" rx="8" fill="#e6f4ea" stroke="#2e7d4f"/>
+  </g>
+  <g text-anchor="middle" fill="#1f2933">
+    <g font-size="18" font-weight="600">
+      <text x="150" y="104">People</text><text x="450" y="104">Connected views</text><text x="780" y="104">System model</text>
+      <text x="130" y="354">Work item</text><text x="370" y="354">Agents</text><text x="590" y="354">Code and tests</text><text x="830" y="354">Checks</text>
+    </g>
+    <g font-size="14">
+      <text x="150" y="130">lead the design</text><text x="450" y="130">structure, flows, changes</text><text x="780" y="130">intent, behavior, structure, decisions</text>
+      <text x="130" y="380">task and context</text><text x="370" y="380">ask or build</text><text x="590" y="380">the result</text><text x="830" y="380">result vs. model</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#44546a" stroke-width="2" marker-end="url(#a)">
+    <path d="M262 110H338" marker-start="url(#a)"/>
+    <path d="M562 110H638" marker-start="url(#a)"/>
+    <path d="M700 162V230H130V308"/>
+    <path d="M222 360H283"/>
+    <path d="M457 360H503"/>
+    <path d="M677 360H738"/>
+    <path d="M840 308V162"/>
+  </g>
+  <g font-size="14" fill="#44546a">
+    <text x="415" y="220" text-anchor="middle">the part a change touches</text>
+    <text x="850" y="240">findings</text>
+  </g>
+</svg>
