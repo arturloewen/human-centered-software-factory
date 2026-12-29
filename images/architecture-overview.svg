@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title id="t">Architecture overview</title>
-  <desc id="d">People work in connected views of the system model. Work items are cut from the model. Agents write code and tests inside an enforced environment. Checks compare the result with the model and return findings.</desc>
+  <desc id="d">People work in connected views of the system model. Work items are cut from the model. Agents write code and tests inside an enforced environment. Checks compare the result with the model and report findings to people.</desc>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#44546a"/></marker>
   </defs>
   <rect width="960" height="500" fill="#ffffff"/>
   <g font-size="14" fill="#5b6675">
     <text x="40" y="42">People design and decide</text>
-    <text x="40" y="482">Agents build, checks compare</text>
+    <text x="40" y="488">Agents build, checks compare</text>
   </g>
   <rect x="265" y="285" width="430" height="165" rx="10" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="7 5"/>
   <text x="480" y="440" font-size="14" fill="#92400e" text-anchor="middle">Enforced limits on files, network and credentials</text>
@@ -41,10 +41,12 @@
     <path d="M222 360H283"/>
     <path d="M457 360H503"/>
     <path d="M677 360H738"/>
-    <path d="M840 308V162"/>
+    <path d="M840 162V308"/>
+    <path d="M830 412V466H20V110H38"/>
   </g>
   <g font-size="14" fill="#44546a">
     <text x="415" y="220" text-anchor="middle">the part a change touches</text>
-    <text x="850" y="240">findings</text>
+    <text x="850" y="240">compared with</text>
+    <text x="820" y="458" text-anchor="end">findings</text>
   </g>
 </svg>

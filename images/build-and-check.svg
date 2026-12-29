@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title id="t">Tests and code are derived separately and then compared</title>
-  <desc id="d">One agent derives tests from the system model, another agent writes the code and cannot change the tests. Checks lead to three possible findings: the code is wrong, the model is outdated, or a case is missing.</desc>
+  <desc id="d">One agent derives tests from the system model, another agent writes the code and cannot change the tests. Checks compare the code with the tests and with the model. A finding that holds has one of three explanations: the code is wrong, the model is outdated, or a case is missing.</desc>
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#44546a"/></marker></defs>
   <rect width="960" height="420" fill="#ffffff"/>
   <g stroke-width="2">
@@ -10,7 +10,7 @@
     <g fill="#fff7ed" stroke="#b45309"><rect x="780" y="60" width="160" height="64" rx="8"/><rect x="780" y="178" width="160" height="64" rx="8"/><rect x="780" y="296" width="160" height="64" rx="8"/></g>
   </g>
   <g fill="none" stroke="#44546a" stroke-width="2" marker-end="url(#a)">
-    <path d="M125 160V95H297"/><path d="M125 262V325H297"/><path d="M520 95H655V157"/><path d="M520 325H655V263"/>
+    <path d="M125 160V95H297"/><path d="M125 262V325H297"/><path d="M520 95H655V157"/><path d="M520 325H655V263"/><path d="M222 246H587"/>
     <path d="M722 210H777"/><path d="M750 210V92H777"/><path d="M750 210V328H777"/>
   </g>
   <path d="M410 142V278" fill="none" stroke="#8a94a3" stroke-width="2" stroke-dasharray="4 5"/>
